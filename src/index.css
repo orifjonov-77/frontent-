@@ -17,18 +17,18 @@
 
 /* ====== LIGHT THEME ====== */
 [data-theme="light"] {
-  --bg: #f6f1e7;
-  --bg-card: rgba(255, 255, 255, 0.88);
-  --bg-card-hover: #f0e8da;
-  --bg-glass: rgba(253, 250, 245, 0.78);
-  --bg-input: rgba(248, 243, 234, 0.92);
-  --bg-nav: rgba(253, 250, 245, 0.88);
-  --bg-secondary: #efe8da;
+  --bg: #eaf2ff;
+  --bg-card: rgba(255, 255, 255, 0.9);
+  --bg-card-hover: #e0ecff;
+  --bg-glass: rgba(244, 248, 255, 0.8);
+  --bg-input: rgba(238, 245, 255, 0.95);
+  --bg-nav: rgba(248, 251, 255, 0.88);
+  --bg-secondary: #e2edff;
   --text: #0f172a;
   --text-secondary: #3e4c6a;
   --text-muted: #7c8db5;
-  --border: rgba(210, 198, 178, 0.6);
-  --border-light: rgba(226, 216, 198, 0.55);
+  --border: rgba(186, 210, 248, 0.65);
+  --border-light: rgba(208, 226, 255, 0.6);
   --border-focus: #1d4ed8;
   --primary: #0052b4;
   --primary-hover: #003d8a;
