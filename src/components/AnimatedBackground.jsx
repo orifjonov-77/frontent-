@@ -126,7 +126,7 @@ const AnimatedBackground = memo(function AnimatedBackground() {
     const { theme } = useTheme();
     return (
         <div className="animated-bg-container">
-            {theme === 'dark' ? <Stars /> : <Clouds />}
+            {theme === 'dark' ? <Stars /> : null}
         </div>
     );
 });
