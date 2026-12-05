@@ -362,7 +362,7 @@ export default function Layout() {
                         <div className="footer-brand">
                             <div className="footer-logo-row">
                                 <img src={myLogo} alt="Turon Ta'lim Logo" className="footer-logo-img" />
-                                <h3>{siteSettings.platform_title || t('platformTitle')}</h3>
+                                <h3>{t('platformTitle')}</h3>
                             </div>
                             <p>{siteSettings.footer_desc || t('footerDesc')}</p>
                         </div>
@@ -373,9 +373,10 @@ export default function Layout() {
                             {user && <Link to="/results">{t('myResults')}</Link>}
                         </div>
                         <div className="footer-contact">
-                            <p>📞 {siteSettings.contact_phone}</p>
-                            <p>👨‍🏫 {siteSettings.teacher_name}</p>
-                            <p>🤖 {siteSettings.bot_username}</p>
+                            <p>🎯 Natijaga asoslangan ta'lim</p>
+                            <p>👨‍🏫 5+ yillik tajribaga ega ustozlar</p>
+                            <p>🏆 5000+ muvaffaqiyatli bitiruvchilar</p>
+                            <p>📞 +998 95 200-00-66</p>
                             {isAdmin && (
                                 <button
                                     type="button"
@@ -392,7 +393,7 @@ export default function Layout() {
                         </div>
                     </div>
                     <div className="footer-bottom">
-                        <p>{siteSettings.copyright_text || t('allRights')}</p>
+                        <p>{t('allRights')}</p>
                     </div>
                 </div>
             </footer>
