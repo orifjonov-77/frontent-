@@ -50,6 +50,7 @@ export default function LoginPage() {
         phone: cleanPhone(phone),
         full_name: mode === 'register' ? (fullName.trim() || null) : null,
       });
+      const targetBotLink = res.data.bot_link || botLink;
       if (res.data.bot_link) {
         setBotLink(res.data.bot_link);
       }
@@ -61,6 +62,9 @@ export default function LoginPage() {
           : '📲 @mdevsayt_bot ga o\'tib 6 xonali kodni oling va kiriting!'
       );
       setStep(2);
+      if (targetBotLink) {
+        window.open(targetBotLink, '_blank', 'noopener,noreferrer');
+      }
     } catch (err) {
       const msg = err.response?.data?.detail || t('errorOccurred');
       setError(msg);
