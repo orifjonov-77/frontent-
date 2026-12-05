@@ -107,7 +107,7 @@ export default function CoursePage() {
 
     const modulePrice = course ? getModulePrice(course.module_name, course.module_price) : 0;
 
-    if (loading) return <div className="page-loader"><div className="branded-loader"><img src={myLogo} alt="MDev" className="branded-loader-logo" /><span className="branded-loader-text">MDev...</span><div className="branded-loader-dots"><span></span><span></span><span></span></div></div></div>;
+    if (loading) return <div className="page-loader"><div className="branded-loader"><img src={myLogo} alt="Turon Ta'lim" className="branded-loader-logo" /><span className="branded-loader-text">Turon Ta'lim...</span><div className="branded-loader-dots"><span></span><span></span><span></span></div></div></div>;
     if (error || !course) {
         return (
             <div className="course-page container animate-fade">
@@ -362,7 +362,7 @@ export default function CoursePage() {
                                 </p>
                             )}
                             <p style={{ color: 'var(--text-secondary)', maxWidth: '540px', margin: '0 auto' }}>
-                                Siz yakuniy sertifikat sinovidan muvaffaqiyatli o'tdingiz! Hozirda so'rovingiz adminga yuborilgan. Admin sertifikatingizni tasdiqlashi bilan shu yerda va <strong>@mdevsayt_bot</strong> Telegram botida rasm hamda PDF shakli paydo bo'ladi.
+                                Siz yakuniy sertifikat sinovidan muvaffaqiyatli o'tdingiz! Hozirda so'rovingiz adminga yuborilgan. Admin sertifikatingizni tasdiqlashi bilan shu yerda va <strong>@Turon Ta'limsayt_bot</strong> Telegram botida rasm hamda PDF shakli paydo bo'ladi.
                             </p>
                         </div>
                     ) : (allLessonsDone || certStatus?.all_lessons_completed) ? (

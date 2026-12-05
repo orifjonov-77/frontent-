@@ -24,8 +24,8 @@ const TermsPage = lazy(() => import('./pages/TermsPage'));
 const PageLoader = () => (
   <div className="page-loader">
     <div className="branded-loader">
-      <img src="/logo.png" alt="MDev" className="branded-loader-logo" />
-      <span className="branded-loader-text">MDev...</span>
+      <img src="/logo.png" alt="Turon Ta'lim" className="branded-loader-logo" />
+      <span className="branded-loader-text">Turon Ta'lim...</span>
       <div className="branded-loader-dots">
         <span></span><span></span><span></span>
       </div>

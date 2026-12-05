@@ -9,8 +9,8 @@ export default function TermsPage() {
     const { t } = useLang();
     const [siteInfo, setSiteInfo] = useState({
         teacher_name: 'Muhammaddiyor Orifjonov',
-        contact_phone: '+998 88 981 02 06',
-        bot_username: '@mdevsayt_bot',
+        contact_phone: '+998 95 200 00 66',
+        bot_username: '@Turon Ta'limsayt_bot',
     });
 
     useEffect(() => {

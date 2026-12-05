@@ -23,12 +23,12 @@ export default function Layout() {
     const [installGuideOpen, setInstallGuideOpen] = useState(false);
     const [showManualGuide, setShowManualGuide] = useState(false);
     const [siteSettings, setSiteSettings] = useState({
-        platform_title: 'MDev Platform',
+        platform_title: 'Turon Ta'lim',
         footer_desc: "Online ta'lim platformasi — Professional IT ko'nikmalar",
-        contact_phone: '+998 88 981 02 06',
+        contact_phone: '+998 95 200 00 66',
         teacher_name: 'Muhammaddiyor Orifjonov',
-        bot_username: '@mdevsayt_bot',
-        copyright_text: '© 2024 MDev Platform. Barcha huquqlar himoyalangan.',
+        bot_username: '@Turon Ta'limsayt_bot',
+        copyright_text: '© 2024 Turon Ta'lim. Barcha huquqlar himoyalangan.',
         card_number: '5614 6819 0511 2722',
         card_holder: 'Orifjonov Muhammaddiyor',
         card_expiry: '07/30',
@@ -199,8 +199,8 @@ export default function Layout() {
             <nav className="nav" role="navigation" aria-label="Main navigation">
                 <div className="nav-inner">
                     <Link to="/" className="nav-logo">
-                        <img src={myLogo} alt="MDev Logo" className="nav-logo-img" />
-                        <span className="nav-logo-text">MDev</span>
+                        <img src={myLogo} alt="Turon Ta'lim Logo" className="nav-logo-img" />
+                        <span className="nav-logo-text">Turon Ta'lim</span>
                     </Link>
 
                     <div
@@ -278,7 +278,7 @@ export default function Layout() {
                                 type="button"
                                 className="btn btn-primary btn-sm nav-download-btn"
                                 onClick={handleDownloadApp}
-                                title="MDev ilovasini telefon yoki kompyuterga yuklab olish"
+                                title="Turon Ta'lim ilovasini telefon yoki kompyuterga yuklab olish"
                             >
                                 <Download size={15} />
                                 <span className="download-btn-label">Yuklab olish</span>
@@ -361,7 +361,7 @@ export default function Layout() {
                     <div className="footer-content">
                         <div className="footer-brand">
                             <div className="footer-logo-row">
-                                <img src={myLogo} alt="MDev Logo" className="footer-logo-img" />
+                                <img src={myLogo} alt="Turon Ta'lim Logo" className="footer-logo-img" />
                                 <h3>{siteSettings.platform_title || t('platformTitle')}</h3>
                             </div>
                             <p>{siteSettings.footer_desc || t('footerDesc')}</p>
@@ -419,7 +419,7 @@ export default function Layout() {
                                     className="input"
                                     value={footerForm.contact_phone || ''}
                                     onChange={(e) => setFooterForm(p => ({ ...p, contact_phone: e.target.value }))}
-                                    placeholder="+998 88 981 02 06"
+                                    placeholder="+998 95 200 00 66"
                                 />
                             </div>
                             <div className="form-group" style={{ marginBottom: 0 }}>
@@ -437,7 +437,7 @@ export default function Layout() {
                                     className="input"
                                     value={footerForm.bot_username || ''}
                                     onChange={(e) => setFooterForm(p => ({ ...p, bot_username: e.target.value }))}
-                                    placeholder="@mdevsayt_bot"
+                                    placeholder="@Turon Ta'limsayt_bot"
                                 />
                             </div>
                             <div className="form-group" style={{ marginBottom: 0 }}>
@@ -446,7 +446,7 @@ export default function Layout() {
                                     className="input"
                                     value={footerForm.platform_title || ''}
                                     onChange={(e) => setFooterForm(p => ({ ...p, platform_title: e.target.value }))}
-                                    placeholder="MDev Platform"
+                                    placeholder="Turon Ta'lim"
                                 />
                             </div>
                             <div className="form-group" style={{ marginBottom: 0 }}>
@@ -519,9 +519,9 @@ export default function Layout() {
                             <X size={18} />
                         </button>
                         <div className="install-modal-header">
-                            <img src={myLogo} alt="MDev" className="install-modal-logo" />
+                            <img src={myLogo} alt="Turon Ta'lim" className="install-modal-logo" />
                             <div>
-                                <h3>📲 MDev ilovasini yuklab olasizmi?</h3>
+                                <h3>📲 Turon Ta'lim ilovasini yuklab olasizmi?</h3>
                                 <p>Platformani telefon yoki kompyuteringizga tezkor ilova sifatida o'rnating!</p>
                             </div>
                         </div>
@@ -529,7 +529,7 @@ export default function Layout() {
                         {/* Confirmation Banner */}
                         <div className="install-confirm-banner">
                             <p className="install-confirm-question">
-                                <strong>MDev ilovasini qurilmangizga yuklab olmoqchimisiz?</strong>
+                                <strong>Turon Ta'lim ilovasini qurilmangizga yuklab olmoqchimisiz?</strong>
                             </p>
                             <p className="install-confirm-desc">
                                 Ilova orqali sayt tezroq ishlaydi, internet kam sarflanadi va brauzersiz bir klikda ochiladi.
@@ -593,7 +593,7 @@ export default function Layout() {
                                         <strong>Kompyuter / Noutbuk (Chrome / Edge)</strong>
                                     </div>
                                     <ol>
-                                        <li>Manzil qatori (URL) o'ng tomonidagi <strong>📥 O'rnatish (Install MDev)</strong> belgisini bosing.</li>
+                                        <li>Manzil qatori (URL) o'ng tomonidagi <strong>📥 O'rnatish (Install Turon Ta'lim)</strong> belgisini bosing.</li>
                                         <li>Tasdiqlash oynasida <strong>«O'rnatish» (Install)</strong> tugmasini bosing.</li>
                                     </ol>
                                 </div>

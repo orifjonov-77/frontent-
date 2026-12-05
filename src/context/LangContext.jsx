@@ -74,7 +74,7 @@ const translations = {
 
         // Footer
         footerDesc: "Online ta'lim platformasi — Professional IT ko'nikmalar",
-        allRights: "© 2024 MDev Platform. Barcha huquqlar himoyalangan.",
+        allRights: "© 2024 Turon Ta'lim. Barcha huquqlar himoyalangan.",
 
         // Login
         yourName: "Ismingiz",
@@ -92,15 +92,15 @@ const translations = {
         back: "← Orqaga",
         errorOccurred: "Xatolik yuz berdi",
         wrongCode: "Kod noto'g'ri",
-        platformTitle: "MDev Platform",
+        platformTitle: "Turon Ta'lim",
         platformSubtitle: "Online ta'lim platformasi",
 
         // Chat
-        chatTitle: "MDev AI Yordamchi",
+        chatTitle: "Turon Ta'lim AI Yordamchi",
         typing: "✍️ Yozmoqda...",
         online: "Online",
         chatHello: "Salom! 👋",
-        chatDesc: "Men MDev AI yordamchiman. Savollaringizga javob beraman!",
+        chatDesc: "Men Turon Ta'lim AI yordamchiman. Savollaringizga javob beraman!",
         typeMessage: "Xabar yozing...",
         sendFailed: "Xabar yuborilmadi. Qaytadan urinib ko'ring.",
         send: "Yuborish",
@@ -182,7 +182,7 @@ const translations = {
 
         // TermsPage
         termsTitle: "📋 Platforma qoidalari",
-        termsSubtitle: "MDev Academy platformasida o'qish tartibi va qoidalar",
+        termsSubtitle: "Turon Ta'lim platformasida o'qish tartibi va qoidalar",
         registration: "Ro'yxatdan o'tish",
         t_reg1: "Telegram orqali ro'yxatdan o'tiladi",
         t_reg2: "Telefon raqam va to'liq ism talab qilinadi",
@@ -378,7 +378,7 @@ const translations = {
         freeRegister: "Register for free",
 
         footerDesc: "Online learning platform — Professional IT skills",
-        allRights: "© 2024 MDev Platform. All rights reserved.",
+        allRights: "© 2024 Turon Ta'lim. All rights reserved.",
 
         yourName: "Your name",
         phoneNumber: "Phone number",
@@ -395,14 +395,14 @@ const translations = {
         back: "← Back",
         errorOccurred: "An error occurred",
         wrongCode: "Wrong code",
-        platformTitle: "MDev Platform",
+        platformTitle: "Turon Ta'lim",
         platformSubtitle: "Online learning platform",
 
-        chatTitle: "MDev AI Assistant",
+        chatTitle: "Turon Ta'lim AI Assistant",
         typing: "✍️ Typing...",
         online: "Online",
         chatHello: "Hello! 👋",
-        chatDesc: "I'm the MDev AI assistant. I'll answer your questions!",
+        chatDesc: "I'm the Turon Ta'lim AI assistant. I'll answer your questions!",
         typeMessage: "Type a message...",
         sendFailed: "Message not sent. Please try again.",
         send: "Send",
@@ -474,7 +474,7 @@ const translations = {
         profileUpdated: "Profile updated!",
 
         termsTitle: "📋 Platform Rules",
-        termsSubtitle: "Study rules and regulations at MDev Academy",
+        termsSubtitle: "Study rules and regulations at Turon Ta'lim",
         registration: "Registration",
         t_reg1: "Register via Telegram",
         t_reg2: "Phone number and full name required",
@@ -668,7 +668,7 @@ const translations = {
         freeRegister: "Бесплатная регистрация",
 
         footerDesc: "Платформа онлайн обучения — Профессиональные IT навыки",
-        allRights: "© 2024 MDev Platform. Все права защищены.",
+        allRights: "© 2024 Turon Ta'lim. Все права защищены.",
 
         yourName: "Ваше имя",
         phoneNumber: "Номер телефона",
@@ -685,14 +685,14 @@ const translations = {
         back: "← Назад",
         errorOccurred: "Произошла ошибка",
         wrongCode: "Неверный код",
-        platformTitle: "MDev Platform",
+        platformTitle: "Turon Ta'lim",
         platformSubtitle: "Платформа онлайн обучения",
 
-        chatTitle: "MDev AI Помощник",
+        chatTitle: "Turon Ta'lim AI Помощник",
         typing: "✍️ Печатает...",
         online: "Онлайн",
         chatHello: "Привет! 👋",
-        chatDesc: "Я AI помощник MDev. Отвечу на ваши вопросы!",
+        chatDesc: "Я AI помощник Turon Ta'lim. Отвечу на ваши вопросы!",
         typeMessage: "Напишите сообщение...",
         sendFailed: "Сообщение не отправлено. Попробуйте снова.",
         send: "Отправить",
@@ -764,7 +764,7 @@ const translations = {
         profileUpdated: "Профиль обновлен!",
 
         termsTitle: "📋 Правила платформы",
-        termsSubtitle: "Порядок обучения и правила MDev Academy",
+        termsSubtitle: "Порядок обучения и правила Turon Ta'lim",
         registration: "Регистрация",
         t_reg1: "Регистрация через Telegram",
         t_reg2: "Нужен номер телефона и полное имя",

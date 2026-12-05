@@ -412,12 +412,12 @@ export default function AdminPage() {
 
     // Site settings (Footer, contact phone, teacher name, bot, card info)
     const [siteSettings, setSiteSettings] = useState({
-        platform_title: 'MDev Platform',
+        platform_title: 'Turon Ta'lim',
         footer_desc: "Online ta'lim platformasi — Professional IT ko'nikmalar",
-        contact_phone: '+998 88 981 02 06',
+        contact_phone: '+998 95 200 00 66',
         teacher_name: 'Muhammaddiyor Orifjonov',
-        bot_username: '@mdevsayt_bot',
-        copyright_text: '© 2024 MDev Platform. Barcha huquqlar himoyalangan.',
+        bot_username: '@Turon Ta'limsayt_bot',
+        copyright_text: '© 2024 Turon Ta'lim. Barcha huquqlar himoyalangan.',
         card_number: '5614 6819 0511 2722',
         card_holder: 'Orifjonov Muhammaddiyor',
         card_expiry: '07/30',
@@ -908,7 +908,7 @@ export default function AdminPage() {
 
             <div className="admin-content">
                 {loading && tab !== 'content' ? (
-                    <div className="page-loader"><div className="branded-loader"><img src="/logo.png" alt="MDev" className="branded-loader-logo" /><span className="branded-loader-text">MDev...</span><div className="branded-loader-dots"><span></span><span></span><span></span></div></div></div>
+                    <div className="page-loader"><div className="branded-loader"><img src="/logo.png" alt="Turon Ta'lim" className="branded-loader-logo" /><span className="branded-loader-text">Turon Ta'lim...</span><div className="branded-loader-dots"><span></span><span></span><span></span></div></div></div>
                 ) : (
                     <>
                         {/* ============ DASHBOARD ============ */}
@@ -1823,7 +1823,7 @@ export default function AdminPage() {
                                             className="input"
                                             value={siteSettings.contact_phone || ''}
                                             onChange={e => setSiteSettings(p => ({ ...p, contact_phone: e.target.value }))}
-                                            placeholder="+998 88 981 02 06"
+                                            placeholder="+998 95 200 00 66"
                                         />
                                     </div>
 
@@ -1843,7 +1843,7 @@ export default function AdminPage() {
                                             className="input"
                                             value={siteSettings.bot_username || ''}
                                             onChange={e => setSiteSettings(p => ({ ...p, bot_username: e.target.value }))}
-                                            placeholder="@mdevsayt_bot"
+                                            placeholder="@Turon Ta'limsayt_bot"
                                         />
                                     </div>
 
@@ -1853,7 +1853,7 @@ export default function AdminPage() {
                                             className="input"
                                             value={siteSettings.platform_title || ''}
                                             onChange={e => setSiteSettings(p => ({ ...p, platform_title: e.target.value }))}
-                                            placeholder="MDev Platform"
+                                            placeholder="Turon Ta'lim"
                                         />
                                     </div>
 
@@ -2328,7 +2328,7 @@ export default function AdminPage() {
             {/* Student Detail Modal */}
             <Modal open={!!studentDetail} title={`👤 ${studentDetail?.full_name || 'Talaba'}`} onClose={() => setStudentDetail(null)}>
                 {studentDetailLoading ? (
-                    <div className="page-loader"><div className="branded-loader"><img src="/logo.png" alt="MDev" className="branded-loader-logo" /><span className="branded-loader-text">MDev...</span><div className="branded-loader-dots"><span></span><span></span><span></span></div></div></div>
+                    <div className="page-loader"><div className="branded-loader"><img src="/logo.png" alt="Turon Ta'lim" className="branded-loader-logo" /><span className="branded-loader-text">Turon Ta'lim...</span><div className="branded-loader-dots"><span></span><span></span><span></span></div></div></div>
                 ) : studentDetail ? (
                     <div className="student-detail-content">
                         {/* Basic Info */}

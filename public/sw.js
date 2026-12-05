@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mdev-v10';
+const CACHE_NAME = 'Turon Ta'lim-v10';
 const STATIC_ASSETS = [
     '/',
     '/logo.png',
