@@ -165,6 +165,7 @@ export const ratingAPI = {
 
 // Admin
 export const adminAPI = {
+    addAdmin: (data) => api.post('/admin/admins', data),
   dashboard: () => api.get('/admin/dashboard'),
   getStudents: () => api.get('/admin/students'),
   getStudent: (id) => api.get(`/admin/students/${id}`),

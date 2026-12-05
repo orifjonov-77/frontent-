@@ -327,6 +327,9 @@ export default function AdminPage() {
     const { user, isAdmin } = useAuth();
     const navigate = useNavigate();
     const [tab, setTab] = useState('dashboard');
+    const [newAdminPhone, setNewAdminPhone] = useState('+998');
+    const [newAdminName, setNewAdminName] = useState('');
+    const [addingAdmin, setAddingAdmin] = useState(false);
     const [data, setData] = useState(null);
     const [loading, setLoading] = useState(true);
     const [submitting, setSubmitting] = useState(false);
@@ -1167,6 +1170,52 @@ export default function AdminPage() {
 
                         {/* ============ STUDENTS ============ */}
                         {tab === 'students' && (
+                            <>
+                            <div className="card" style={{ marginBottom: '1rem', padding: '1rem 1.25rem' }}>
+                                <h3 style={{ marginBottom: '0.75rem', fontSize: '1rem' }}>🛡️ Yangi admin qo'shish</h3>
+                                <form
+                                    onSubmit={async (e) => {
+                                        e.preventDefault();
+                                        if (!newAdminPhone || newAdminPhone.replace(/\D/g, '').length < 9) {
+                                            toast.error("Telefon raqamni to'g'ri kiriting");
+                                            return;
+                                        }
+                                        setAddingAdmin(true);
+                                        try {
+                                            await adminAPI.addAdmin({ phone: newAdminPhone, full_name: newAdminName });
+                                            toast.success("Yangi admin muvaffaqiyatli qo'shildi!");
+                                            setNewAdminPhone('+998');
+                                            setNewAdminName('');
+                                        } catch (err) {
+                                            toast.error(err.response?.data?.detail || "Xatolik yuz berdi");
+                                        } finally {
+                                            setAddingAdmin(false);
+                                        }
+                                    }}
+                                    style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap', alignItems: 'center' }}
+                                >
+                                    <input
+                                        type="text"
+                                        className="input"
+                                        placeholder="Ism (ixtiyoriy)"
+                                        value={newAdminName}
+                                        onChange={(e) => setNewAdminName(e.target.value)}
+                                        style={{ maxWidth: '220px' }}
+                                    />
+                                    <input
+                                        type="tel"
+                                        className="input"
+                                        placeholder="+998901234567"
+                                        value={newAdminPhone}
+                                        onChange={(e) => setNewAdminPhone(e.target.value)}
+                                        required
+                                        style={{ maxWidth: '200px' }}
+                                    />
+                                    <button type="submit" className="btn btn-primary btn-sm" disabled={addingAdmin}>
+                                        {addingAdmin ? "Qo'shilmoqda..." : "+ Admin qo'shish"}
+                                    </button>
+                                </form>
+                            </div>
                             <div className="table-wrap">
                                 <table className="admin-table">
                                     <thead><tr><th>Ism</th><th>Telefon</th><th>Status</th><th>To'lagan</th><th>Sana</th><th>Amal</th></tr></thead>
@@ -1194,6 +1243,7 @@ export default function AdminPage() {
                                     </tbody>
                                 </table>
                             </div>
+                            </>
                         )}
 
                         {/* ============ PAYMENTS ============ */}
