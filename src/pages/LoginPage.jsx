@@ -9,8 +9,8 @@ import myLogo from '../assets/mylogo.png';
 import './LoginPage.css';
 
 export default function LoginPage() {
-  // mode: 'register' (Ro'yxatdan o'tish: Ism + Nomer -> @Turon Ta'limsayt_bot -> 6 xonali Kod)
-  //       'login'    (Kirish: Nomer -> @Turon Ta'limsayt_bot -> 6 xonali Kod)
+  // mode: 'register' (Ro'yxatdan o'tish: Ism + Nomer -> @mdevsayt_bot -> 6 xonali Kod)
+  //       'login'    (Kirish: Nomer -> @mdevsayt_bot -> 6 xonali Kod)
   const [mode, setMode] = useState('register');
   const [step, setStep] = useState(1);
   const [fullName, setFullName] = useState('');
@@ -18,7 +18,7 @@ export default function LoginPage() {
   const [code, setCode] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
-  const [botLink, setBotLink] = useState('https://t.me/Turon Ta'limsayt_bot?start=link');
+  const [botLink, setBotLink] = useState('https://t.me/mdevsayt_bot?start=link');
   const [codeSent, setCodeSent] = useState(false);
 
   const { user, login } = useAuth();
@@ -57,8 +57,8 @@ export default function LoginPage() {
       setCodeSent(isLinked);
       toast.success(
         isLinked
-          ? '📲 Telegram botga (@Turon Ta'limsayt_bot) 6 xonali kod yuborildi! Uni kiriting.'
-          : '📲 @Turon Ta'limsayt_bot ga o\'tib 6 xonali kodni oling va kiriting!'
+          ? '📲 Telegram botga (@mdevsayt_bot) 6 xonali kod yuborildi! Uni kiriting.'
+          : '📲 @mdevsayt_bot ga o\'tib 6 xonali kodni oling va kiriting!'
       );
       setStep(2);
     } catch (err) {
@@ -70,7 +70,7 @@ export default function LoginPage() {
     }
   };
 
-  // 2-QADAM: @Turon Ta'limsayt_bot ga kelgan 6 xonali kodni tekshirib kirish (100% xavfsiz)
+  // 2-QADAM: @mdevsayt_bot ga kelgan 6 xonali kodni tekshirib kirish (100% xavfsiz)
   const handleVerifyCode = async (e) => {
     e.preventDefault();
     if (code.trim().length < 4) {
@@ -192,20 +192,20 @@ export default function LoginPage() {
           </form>
         )}
 
-        {/* ====== 2-QADAM: @Turon Ta'limsayt_bot + 6 xonali kodni kiritish ====== */}
+        {/* ====== 2-QADAM: @mdevsayt_bot + 6 xonali kodni kiritish ====== */}
         {step === 2 && (
           <div className="login-step2">
             <div className="bot-instructions">
               <Bot size={34} className="bot-icon" />
-              <h3>@Turon Ta'limsayt_bot</h3>
+              <h3>@mdevsayt_bot</h3>
               <p style={{ color: 'var(--success)', fontWeight: 600, marginBottom: '0.5rem' }}>
                 <CheckCircle size={15} style={{ verticalAlign: 'middle', marginRight: '4px' }} />
                 {codeSent
-                  ? 'Telegram botga (@Turon Ta'limsayt_bot) 6 xonali kod yuborildi! Kodni kiriting:'
-                  : 'Telegram botdan (@Turon Ta'limsayt_bot) 6 xonali kodni oling va pastga kiriting:'}
+                  ? 'Telegram botga (@mdevsayt_bot) 6 xonali kod yuborildi! Kodni kiriting:'
+                  : 'Telegram botdan (@mdevsayt_bot) 6 xonali kodni oling va pastga kiriting:'}
               </p>
               <div className="bot-steps-list">
-                <p>1. Quyidagi tugmani bosib <b>@Turon Ta'limsayt_bot</b> ga o'ting</p>
+                <p>1. Quyidagi tugmani bosib <b>@mdevsayt_bot</b> ga o'ting</p>
                 <p>2. Botda <b>"📱 Telefon raqamni ulash"</b> tugmasini bosing</p>
                 <p>3. Bot sizga bergan <b>6 xonali kodni</b> pastga kiriting</p>
               </div>
@@ -216,7 +216,7 @@ export default function LoginPage() {
                 className="btn btn-accent btn-lg"
                 style={{ width: '100%', marginTop: '0.5rem' }}
               >
-                <Bot size={18} /> <span>@Turon Ta'limsayt_bot ga o'tish</span>
+                <Bot size={18} /> <span>@mdevsayt_bot ga o'tish</span>
               </a>
             </div>
 

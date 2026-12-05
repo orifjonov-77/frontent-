@@ -23,12 +23,12 @@ export default function Layout() {
     const [installGuideOpen, setInstallGuideOpen] = useState(false);
     const [showManualGuide, setShowManualGuide] = useState(false);
     const [siteSettings, setSiteSettings] = useState({
-        platform_title: 'Turon Ta'lim',
+        platform_title: "Turon Ta'lim",
         footer_desc: "Online ta'lim platformasi — Professional IT ko'nikmalar",
         contact_phone: '+998 95 200 00 66',
         teacher_name: 'Muhammaddiyor Orifjonov',
-        bot_username: '@Turon Ta'limsayt_bot',
-        copyright_text: '© 2024 Turon Ta'lim. Barcha huquqlar himoyalangan.',
+        bot_username: '@mdevsayt_bot',
+        copyright_text: "© 2024 Turon Ta'lim. Barcha huquqlar himoyalangan.",
         card_number: '5614 6819 0511 2722',
         card_holder: 'Orifjonov Muhammaddiyor',
         card_expiry: '07/30',
@@ -437,7 +437,7 @@ export default function Layout() {
                                     className="input"
                                     value={footerForm.bot_username || ''}
                                     onChange={(e) => setFooterForm(p => ({ ...p, bot_username: e.target.value }))}
-                                    placeholder="@Turon Ta'limsayt_bot"
+                                    placeholder="@mdevsayt_bot"
                                 />
                             </div>
                             <div className="form-group" style={{ marginBottom: 0 }}>

@@ -362,7 +362,7 @@ export default function CoursePage() {
                                 </p>
                             )}
                             <p style={{ color: 'var(--text-secondary)', maxWidth: '540px', margin: '0 auto' }}>
-                                Siz yakuniy sertifikat sinovidan muvaffaqiyatli o'tdingiz! Hozirda so'rovingiz adminga yuborilgan. Admin sertifikatingizni tasdiqlashi bilan shu yerda va <strong>@Turon Ta'limsayt_bot</strong> Telegram botida rasm hamda PDF shakli paydo bo'ladi.
+                                Siz yakuniy sertifikat sinovidan muvaffaqiyatli o'tdingiz! Hozirda so'rovingiz adminga yuborilgan. Admin sertifikatingizni tasdiqlashi bilan shu yerda va <strong>@mdevsayt_bot</strong> Telegram botida rasm hamda PDF shakli paydo bo'ladi.
                             </p>
                         </div>
                     ) : (allLessonsDone || certStatus?.all_lessons_completed) ? (
