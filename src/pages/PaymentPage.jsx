@@ -101,7 +101,7 @@ export default function PaymentPage() {
 
     return (
         <div className="payment-page container animate-fade">
-            <button onClick={() => navigate(-1)} className="back-link"><ArrowLeft size={16} /> {t('backBtn')}</button>
+            <button onClick={() => navigate(-1)} className="btn btn-secondary btn-sm" style={{ marginBottom: '1rem' }}><ArrowLeft size={16} /> {t('backBtn')}</button>
 
             <div className="payment-wrapper">
                 <div className="payment-stepper">
