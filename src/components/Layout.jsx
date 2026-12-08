@@ -364,7 +364,7 @@ export default function Layout() {
                                 <img src={myLogo} alt="Turon Ta'lim Logo" className="footer-logo-img" />
                                 <h3>{t('platformTitle')}</h3>
                             </div>
-                            <p>{siteSettings.footer_desc || t('footerDesc')}</p>
+                            <p>{t('footerDesc')}</p>
                         </div>
                         <div className="footer-links">
                             <Link to="/modules">{t('modules')}</Link>
@@ -373,9 +373,9 @@ export default function Layout() {
                             {user && <Link to="/results">{t('myResults')}</Link>}
                         </div>
                         <div className="footer-contact">
-                            <p>🎯 Natijaga asoslangan ta'lim</p>
-                            <p>👨‍🏫 5+ yillik tajribaga ega ustozlar</p>
-                            <p>🏆 5000+ muvaffaqiyatli bitiruvchilar</p>
+                            <p>🎯 {t('resultBasedEdu')}</p>
+                            <p>👨‍🏫 {t('experiencedTeachers')}</p>
+                            <p>🏆 {t('successfulGraduates')}</p>
                             <p>📞 +998 95 200-00-66</p>
                             {isAdmin && (
                                 <button

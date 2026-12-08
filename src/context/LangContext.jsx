@@ -75,6 +75,9 @@ const translations = {
         // Footer
         footerDesc: "Online ta'lim platformasi — Professional IT ko'nikmalar",
         allRights: "© 2024 Turon Ta'lim. Barcha huquqlar himoyalangan.",
+        resultBasedEdu: "Natijaga asoslangan ta'lim",
+        experiencedTeachers: "5+ yillik tajribaga ega ustozlar",
+        successfulGraduates: "5000+ muvaffaqiyatli bitiruvchilar",
 
         // Login
         yourName: "Ismingiz",
@@ -379,6 +382,9 @@ const translations = {
 
         footerDesc: "Online learning platform — Professional IT skills",
         allRights: "© 2024 Turon Ta'lim. All rights reserved.",
+        resultBasedEdu: "Result-oriented education",
+        experiencedTeachers: "Teachers with 5+ years of experience",
+        successfulGraduates: "5000+ successful graduates",
 
         yourName: "Your name",
         phoneNumber: "Phone number",
@@ -669,6 +675,9 @@ const translations = {
 
         footerDesc: "Платформа онлайн обучения — Профессиональные IT навыки",
         allRights: "© 2024 Turon Ta'lim. Все права защищены.",
+        resultBasedEdu: "Обучение, нацеленное на результат",
+        experiencedTeachers: "Преподаватели с опытом 5+ лет",
+        successfulGraduates: "5000+ успешных выпускников",
 
         yourName: "Ваше имя",
         phoneNumber: "Номер телефона",
