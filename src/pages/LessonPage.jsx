@@ -297,7 +297,25 @@ export default function LessonPage() {
         if (/\.(mp4|webm|ogg|mov)(\?|$)/i.test(url)) {
             return (
                 <div className="video-wrapper">
-                    <video controls className="video-player" controlsList="nodownload">
+                    <video
+                        controls
+                        className="video-player"
+                        controlsList="nodownload"
+                        onTimeUpdate={(e) => {
+                            const v = e.currentTarget;
+                            const prev = Number(v.dataset.maxTime || 0);
+                            if (!v.seeking && v.currentTime > prev) {
+                                v.dataset.maxTime = String(v.currentTime);
+                            }
+                        }}
+                        onSeeking={(e) => {
+                            const v = e.currentTarget;
+                            const max = Number(v.dataset.maxTime || 0);
+                            if (!progress?.video_watched && v.currentTime > max + 1) {
+                                v.currentTime = max;
+                            }
+                        }}
+                    >
                         <source src={url} />
                         Brauzeringiz video elementini qo'llab-quvvatlamaydi.
                     </video>
