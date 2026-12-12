@@ -2,6 +2,7 @@ import { useState, useEffect, useRef, useCallback } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { useLang } from '../context/LangContext';
+import { useToast } from '../context/ToastContext';
 import { coursesAPI, testsAPI, homeworkAPI, clearApiCache } from '../api/client';
 import { useModal } from '../components/Modal';
 import { Play, CheckCircle, Clock, FileText, BookOpen, ArrowLeft, ArrowRight, AlertCircle, Send, Loader, Upload, Lock, X, File as FileIcon } from 'lucide-react';
@@ -21,6 +22,7 @@ export default function LessonPage() {
     const navigate = useNavigate();
     const { user } = useAuth();
     const { t } = useLang();
+    const toast = useToast();
     const [progress, setProgress] = useState(null);
     const [activeTab, setActiveTab] = useState('video');
     const [test, setTest] = useState(null);
