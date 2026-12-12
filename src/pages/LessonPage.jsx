@@ -657,25 +657,22 @@ export default function LessonPage() {
                     <button
                         type="button"
                         className="btn btn-secondary btn-sm"
-                        disabled={!lesson?.prev_lesson_id}
-                        onClick={() => lesson?.prev_lesson_id && navigate(`/lesson/${lesson.prev_lesson_id}`)}
+                        disabled={Number(lessonId) <= 1}
+                        onClick={() => Number(lessonId) > 1 && navigate(`/lesson/${Number(lessonId) - 1}`)}
                     >
                         <ArrowLeft size={16} /> Oldingi dars
                     </button>
-                    {lesson?.course_id && (
-                        <button
-                            type="button"
-                            className="btn btn-secondary btn-sm"
-                            onClick={() => navigate(`/course/${lesson.course_id}`)}
-                        >
-                            📚 Kurs dasturi
-                        </button>
-                    )}
+                    <button
+                        type="button"
+                        className="btn btn-secondary btn-sm"
+                        onClick={() => navigate('/modules')}
+                    >
+                        📚 Kurs dasturi
+                    </button>
                     <button
                         type="button"
                         className="btn btn-primary btn-sm"
-                        disabled={!lesson?.next_lesson_id}
-                        onClick={() => lesson?.next_lesson_id && navigate(`/lesson/${lesson.next_lesson_id}`)}
+                        onClick={() => navigate(`/lesson/${Number(lessonId) + 1}`)}
                     >
                         Keyingi dars <ArrowRight size={16} />
                     </button>
