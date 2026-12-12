@@ -78,6 +78,10 @@ const translations = {
         resultBasedEdu: "Natijaga asoslangan ta'lim",
         experiencedTeachers: "5+ yillik tajribaga ega ustozlar",
         successfulGraduates: "5000+ muvaffaqiyatli bitiruvchilar",
+        downloadApp: "Yuklab olish",
+        installTitle: "Turon Ta'lim ilovasini yuklab olasizmi?",
+        installYes: "Ha, yuklab olish",
+        installNo: "Yo'q",
 
         // Login
         yourName: "Ismingiz",
@@ -385,6 +389,10 @@ const translations = {
         resultBasedEdu: "Result-oriented education",
         experiencedTeachers: "Teachers with 5+ years of experience",
         successfulGraduates: "5000+ successful graduates",
+        downloadApp: "Download",
+        installTitle: "Download Turon Ta'lim app?",
+        installYes: "Yes, download",
+        installNo: "No",
 
         yourName: "Your name",
         phoneNumber: "Phone number",
@@ -678,6 +686,10 @@ const translations = {
         resultBasedEdu: "Обучение, нацеленное на результат",
         experiencedTeachers: "Преподаватели с опытом 5+ лет",
         successfulGraduates: "5000+ успешных выпускников",
+        downloadApp: "Скачать",
+        installTitle: "Скачать приложение Turon Ta'lim?",
+        installYes: "Да, скачать",
+        installNo: "Нет",
 
         yourName: "Ваше имя",
         phoneNumber: "Номер телефона",

@@ -281,7 +281,7 @@ export default function Layout() {
                                 title="Turon Ta'lim ilovasini telefon yoki kompyuterga yuklab olish"
                             >
                                 <Download size={15} />
-                                <span className="download-btn-label">Yuklab olish</span>
+                                <span className="download-btn-label">{t('downloadApp')}</span>
                             </button>
                         )}
 
@@ -522,7 +522,7 @@ export default function Layout() {
                         <div className="install-modal-header">
                             <img src={myLogo} alt="Turon Ta'lim" className="install-modal-logo" />
                             <div>
-                                <h3>📲 Turon Ta'lim ilovasini yuklab olasizmi?</h3>
+                                <h3>📲 {t('installTitle')}</h3>
                                 <p>Platformani telefon yoki kompyuteringizga tezkor ilova sifatida o'rnating!</p>
                             </div>
                         </div>
