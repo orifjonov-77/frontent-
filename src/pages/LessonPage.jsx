@@ -402,7 +402,7 @@ export default function LessonPage() {
         <div className="lesson-page animate-fade">
             {ModalComponent}
 
-            <button type="button" onClick={() => navigate(-1)} className="back-link"><ArrowLeft size={16} /> {t('backBtn')}</button>
+            <button type="button" onClick={() => navigate(-1)} className="btn btn-secondary btn-sm" style={{ marginBottom: '1rem' }}><ArrowLeft size={16} /> {t('backBtn')}</button>
 
             {/* Tabs */}
             <div className="lesson-tabs">
@@ -410,11 +410,29 @@ export default function LessonPage() {
                     <Play size={16} /> {t('video')}
                 </button>
                 {test && (
-                    <button className={`tab ${activeTab === 'test' ? 'active' : ''} ${progress?.test_passed ? 'completed' : ''}`} onClick={() => setActiveTab('test')}>
+                    <button
+                        className={`tab ${activeTab === 'test' ? 'active' : ''} ${progress?.test_passed ? 'completed' : ''}`}
+                        onClick={() => {
+                            if (!progress?.video_watched) {
+                                toast.error(t('watchVideoFirst') || "Avval videoni to'liq ko'ring!");
+                                return;
+                            }
+                            setActiveTab('test');
+                        }}
+                    >
                         <FileText size={16} /> {t('test')} {progress?.test_passed && <CheckCircle size={12} />}
                     </button>
                 )}
-                <button className={`tab ${activeTab === 'homework' ? 'active' : ''} ${hwStatus?.is_graded ? 'completed' : ''}`} onClick={() => setActiveTab('homework')}>
+                <button
+                    className={`tab ${activeTab === 'homework' ? 'active' : ''} ${hwStatus?.is_graded ? 'completed' : ''}`}
+                    onClick={() => {
+                        if (!progress?.video_watched) {
+                            toast.error(t('watchVideoFirst') || "Avval videoni to'liq ko'ring!");
+                            return;
+                        }
+                        setActiveTab('homework');
+                    }}
+                >
                     <BookOpen size={16} /> {t('homework')} {hwStatus?.is_graded && <CheckCircle size={12} />}
                 </button>
             </div>
