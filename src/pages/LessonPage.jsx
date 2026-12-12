@@ -650,6 +650,35 @@ export default function LessonPage() {
                     </div>
                 )}
 
+                {/* ====== OLDINGI / KEYINGI DARS ====== */}
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.75rem', marginTop: '1.25rem', flexWrap: 'wrap' }}>
+                    <button
+                        type="button"
+                        className="btn btn-secondary btn-sm"
+                        disabled={!lesson?.prev_lesson_id}
+                        onClick={() => lesson?.prev_lesson_id && navigate(`/lesson/${lesson.prev_lesson_id}`)}
+                    >
+                        <ArrowLeft size={16} /> Oldingi dars
+                    </button>
+                    {lesson?.course_id && (
+                        <button
+                            type="button"
+                            className="btn btn-secondary btn-sm"
+                            onClick={() => navigate(`/course/${lesson.course_id}`)}
+                        >
+                            📚 Kurs dasturi
+                        </button>
+                    )}
+                    <button
+                        type="button"
+                        className="btn btn-primary btn-sm"
+                        disabled={!lesson?.next_lesson_id}
+                        onClick={() => lesson?.next_lesson_id && navigate(`/lesson/${lesson.next_lesson_id}`)}
+                    >
+                        Keyingi dars <ArrowRight size={16} />
+                    </button>
+                </div>
+
                 {/* ====== DARS HAQIDA IZOHLAR ====== */}
                 <div className="card" style={{ marginTop: '1.5rem', padding: '1.5rem' }}>
                     <h3 style={{ marginBottom: '1rem', fontSize: '1.1rem' }}>💬 Dars haqida izohlar ({comments.length})</h3>
