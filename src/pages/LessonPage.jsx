@@ -10,6 +10,14 @@ import './LessonPage.css';
 
 export default function LessonPage() {
     const { lessonId } = useParams();
+    const [comments, setComments] = useState(() => {
+        try {
+            return JSON.parse(localStorage.getItem(`turon_lesson_comments_${lessonId}`) || '[]');
+        } catch {
+            return [];
+        }
+    });
+    const [commentInput, setCommentInput] = useState('');
     const navigate = useNavigate();
     const { user } = useAuth();
     const { t } = useLang();
@@ -605,6 +613,58 @@ export default function LessonPage() {
                         ) : null}
                     </div>
                 )}
+
+                {/* ====== DARS HAQIDA IZOHLAR ====== */}
+                <div className="card" style={{ marginTop: '1.5rem', padding: '1.5rem' }}>
+                    <h3 style={{ marginBottom: '1rem', fontSize: '1.1rem' }}>💬 Dars haqida izohlar ({comments.length})</h3>
+                    <form
+                        onSubmit={(e) => {
+                            e.preventDefault();
+                            if (!commentInput.trim()) return;
+                            const next = [
+                                {
+                                    id: Date.now(),
+                                    author: user?.full_name || "O'quvchi",
+                                    text: commentInput.trim(),
+                                    date: new Date().toLocaleString(),
+                                },
+                                ...comments,
+                            ];
+                            setComments(next);
+                            localStorage.setItem(`turon_lesson_comments_${lessonId}`, JSON.stringify(next));
+                            setCommentInput('');
+                            toast.success("Izohingiz qo'shildi!");
+                        }}
+                        style={{ display: 'flex', gap: '0.75rem', marginBottom: '1.25rem', flexWrap: 'wrap' }}
+                    >
+                        <input
+                            type="text"
+                            className="input"
+                            placeholder="Dars bo'yicha fikr yoki savolingizni yozing..."
+                            value={commentInput}
+                            onChange={(e) => setCommentInput(e.target.value)}
+                            style={{ flex: 1, minWidth: '200px' }}
+                        />
+                        <button type="submit" className="btn btn-primary btn-sm">
+                            <Send size={15} /> Yuborish
+                        </button>
+                    </form>
+                    {comments.length === 0 ? (
+                        <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem' }}>Hozircha izohlar yo'q. Birinchi bo'lib fikr bildiring!</p>
+                    ) : (
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+                            {comments.map((c) => (
+                                <div key={c.id} style={{ padding: '0.85rem 1rem', borderRadius: '10px', background: 'var(--bg-secondary)', border: '1px solid var(--border)' }}>
+                                    <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.35rem', fontSize: '0.82rem', color: 'var(--text-muted)' }}>
+                                        <strong style={{ color: 'var(--text)' }}>{c.author}</strong>
+                                        <span>{c.date}</span>
+                                    </div>
+                                    <p style={{ margin: 0, fontSize: '0.95rem' }}>{c.text}</p>
+                                </div>
+                            ))}
+                        </div>
+                    )}
+                </div>
             </div>
         </div>
     );
