@@ -728,7 +728,7 @@ export default function AdminPage() {
             switch (action) {
                 case 'approvePayment': await adminAPI.reviewPayment(args[0], { status: 'approved', admin_comment: 'Tasdiqlandi' }); break;
                 case 'rejectPayment': {
-                    const reason = prompt("Rad etish sababi:");
+                    const reason = prompt("{t('admReject')} sababi:");
                     if (!reason) { setSubmitting(false); return; }
                     await adminAPI.reviewPayment(args[0], { status: 'rejected', admin_comment: reason }); break;
                 }
@@ -1220,7 +1220,7 @@ export default function AdminPage() {
                             </div>
                             <div className="table-wrap">
                                 <table className="admin-table">
-                                    <thead><tr><th>Ism</th><th>Telefon</th><th>Status</th><th>To'lagan</th><th>Sana</th><th>Amal</th></tr></thead>
+                                    <thead><tr><th>{t('admName')}</th><th>{t('admPhone')}</th><th>Status</th><th>{t('admPaid')}</th><th>{t('admDate')}</th><th>{t('admAction')}</th></tr></thead>
                                     <tbody>
                                         {Array.isArray(data) && data.map(s => (
                                             <tr key={s.id}>
@@ -1232,10 +1232,10 @@ export default function AdminPage() {
                                                 <td>
                                                     <div className="action-btns">
                                                         <button className="btn btn-sm btn-info" onClick={() => loadStudentDetail(s.id)}>
-                                                            <Eye size={14} /> Batafsil
+                                                            <Eye size={14} /> {t('admDetails')}
                                                         </button>
                                                         <button className="btn btn-sm btn-secondary" onClick={() => handleAction('toggleStudent', s.id, !s.is_active)}>
-                                                            {s.is_active ? 'Bloklash' : 'Ochish'}
+                                                            {s.is_active ? '{t('admBlock')}' : '{t('admOpen')}'}
                                                         </button>
                                                         <button className="btn btn-sm btn-danger" onClick={() => handleAction('deleteStudent', s.id)}><Trash2 size={14} /></button>
                                                     </div>
@@ -1252,7 +1252,7 @@ export default function AdminPage() {
                         {tab === 'payments' && (
                             <div className="table-wrap">
                                 <table className="admin-table">
-                                    <thead><tr><th>O'quvchi</th><th>Modul</th><th>Summa</th><th>Status</th><th>AI</th><th>Chek</th><th>Amal</th></tr></thead>
+                                    <thead><tr><th>{t('admStudent')}</th><th>{t('admModule')}</th><th>{t('admAmount')}</th><th>Status</th><th>AI</th><th>{t('admReceipt')}</th><th>{t('admAction')}</th></tr></thead>
                                     <tbody>
                                         {Array.isArray(data) && data.map(p => (
                                             <tr key={p.id}>
@@ -1276,17 +1276,17 @@ export default function AdminPage() {
                                                 <td>
                                                     {p.check_image_url && (
                                                         <button className="btn btn-sm btn-secondary" onClick={() => setCheckImageUrl(p.check_image_url)}>
-                                                            <Eye size={14} /> Ko'rish
+                                                            <Eye size={14} /> {t('admView')}
                                                         </button>
                                                     )}
                                                 </td>
                                                 <td>
                                                     <div className="action-btns">
                                                         {p.status !== 'approved' && (
-                                                            <button className="btn btn-sm btn-success" onClick={() => handleAction('approvePayment', p.id)}><Check size={14} /> Tasdiqlash (Ha)</button>
+                                                            <button className="btn btn-sm btn-success" onClick={() => handleAction('approvePayment', p.id)}><Check size={14} /> {t('admApprove')}</button>
                                                         )}
                                                         {p.status !== 'rejected' && (
-                                                            <button className="btn btn-sm btn-danger" onClick={() => handleAction('rejectPayment', p.id)}><X size={14} /> Rad etish</button>
+                                                            <button className="btn btn-sm btn-danger" onClick={() => handleAction('rejectPayment', p.id)}><X size={14} /> {t('admReject')}</button>
                                                         )}
                                                     </div>
                                                 </td>
@@ -1379,7 +1379,7 @@ export default function AdminPage() {
                         {tab === 'homework' && (
                             <div className="table-wrap">
                                 <table className="admin-table">
-                                    <thead><tr><th>O'quvchi</th><th>Vazifa</th><th>Javob</th><th>Fayl</th><th>Sana</th><th>Baho</th><th>Amal</th></tr></thead>
+                                    <thead><tr><th>{t('admStudent')}</th><th>{t('admTask')}</th><th>{t('admAnswer')}</th><th>{t('admFile')}</th><th>{t('admDate')}</th><th>{t('admGrade')}</th><th>{t('admAction')}</th></tr></thead>
                                     <tbody>
                                         {Array.isArray(data) && data.map(s => (
                                             <tr key={s.id}>
@@ -1405,7 +1405,7 @@ export default function AdminPage() {
                                                                 onClick={() => setHwPreview(s)}
                                                                 title="Sayt ichida ko'rish"
                                                             >
-                                                                <Eye size={14} /> Ko'rish
+                                                                <Eye size={14} /> {t('admView')}
                                                             </button>
                                                             <a
                                                                 href={resolveFileUrl(s.file_url)}
@@ -1414,7 +1414,7 @@ export default function AdminPage() {
                                                                 className="btn btn-sm btn-info"
                                                                 title="Yangi oynada ochish yoki yuklab olish"
                                                             >
-                                                                <ExternalLink size={14} /> Ochish
+                                                                <ExternalLink size={14} /> {t('admOpen')}
                                                             </a>
                                                         </div>
                                                     ) : s.answer_text ? (
@@ -1443,7 +1443,7 @@ export default function AdminPage() {
                                                             }>✅ Baho</button>
                                                         </div>
                                                     ) : (
-                                                        <span style={{ color: 'var(--text-muted)', fontSize: '0.8rem' }}>{s.admin_comment || '✅ Baholangan'}</span>
+                                                        <span style={{ color: 'var(--text-muted)', fontSize: '0.8rem' }}>{s.admin_comment || '✅ {t('admGraded')}'}</span>
                                                     )}
                                                 </td>
                                             </tr>
@@ -1479,11 +1479,11 @@ export default function AdminPage() {
                                         <table className="admin-table">
                                             <thead>
                                                 <tr>
-                                                    <th>O'quvchi</th>
+                                                    <th>{t('admStudent')}</th>
                                                     <th>Kurs</th>
                                                     <th>Test natijasi</th>
                                                     <th>Holati</th>
-                                                    <th>Sana</th>
+                                                    <th>{t('admDate')}</th>
                                                     <th>Sertifikat topshirish (+)</th>
                                                 </tr>
                                             </thead>
@@ -1547,7 +1547,7 @@ export default function AdminPage() {
                                     <h3 style={{ marginBottom: '0.75rem' }}>📜 Topshirilgan sertifikatlar ({Array.isArray(data) ? data.length : 0})</h3>
                                     <div className="table-wrap">
                                         <table className="admin-table">
-                                            <thead><tr><th>O'quvchi</th><th>Sertifikat</th><th>Rasm / PDF</th><th>Sana</th><th>Amal</th></tr></thead>
+                                            <thead><tr><th>{t('admStudent')}</th><th>Sertifikat</th><th>Rasm / PDF</th><th>{t('admDate')}</th><th>{t('admAction')}</th></tr></thead>
                                             <tbody>
                                                 {Array.isArray(data) && data.map(c => (
                                                     <tr key={c.id}>
@@ -1854,7 +1854,7 @@ export default function AdminPage() {
                         {tab === 'settings' && (
                             <div className="card animate-fade" style={{ maxWidth: '800px', margin: '0 auto', padding: '1.75rem' }}>
                                 <div className="section-header" style={{ marginBottom: '1.25rem' }}>
-                                    <h3><Edit3 size={18} /> Sayt va Aloqa Ma'lumotlarini Sozlash</h3>
+                                    <h3><Edit3 size={18} /> {t('admSiteSettingsTitle')}</h3>
                                     <button
                                         type="button"
                                         className="btn btn-primary"
@@ -2422,7 +2422,7 @@ export default function AdminPage() {
                             <h4>💰 To'lovlar ({studentDetail.payments?.length || 0})</h4>
                             {studentDetail.payments?.length > 0 ? (
                                 <table className="admin-table" style={{ fontSize: '0.85rem' }}>
-                                    <thead><tr><th>Modul</th><th>Summa</th><th>Status</th><th>Sana</th></tr></thead>
+                                    <thead><tr><th>{t('admModule')}</th><th>{t('admAmount')}</th><th>Status</th><th>{t('admDate')}</th></tr></thead>
                                     <tbody>
                                         {studentDetail.payments.map(p => (
                                             <tr key={p.id}>
@@ -2461,13 +2461,13 @@ export default function AdminPage() {
                             <h4>📋 Uyga vazifalar ({studentDetail.homework_submissions?.length || 0})</h4>
                             {studentDetail.homework_submissions?.length > 0 ? (
                                 <table className="admin-table" style={{ fontSize: '0.85rem' }}>
-                                    <thead><tr><th>Vazifa ID</th><th>Baho</th><th>Status</th></tr></thead>
+                                    <thead><tr><th>Vazifa ID</th><th>{t('admGrade')}</th><th>Status</th></tr></thead>
                                     <tbody>
                                         {studentDetail.homework_submissions.map(h => (
                                             <tr key={h.id}>
                                                 <td>#{h.homework_id}</td>
                                                 <td>{h.score !== null ? <strong>{h.score}/2</strong> : '—'}</td>
-                                                <td><span className={`badge ${h.is_graded ? 'badge-success' : 'badge-warning'}`}>{h.is_graded ? '✅ Baholangan' : '⏳ Kutilmoqda'}</span></td>
+                                                <td><span className={`badge ${h.is_graded ? 'badge-success' : 'badge-warning'}`}>{h.is_graded ? '✅ {t('admGraded')}' : '⏳ Kutilmoqda'}</span></td>
                                             </tr>
                                         ))}
                                     </tbody>
@@ -2480,7 +2480,7 @@ export default function AdminPage() {
                             <h4>📊 Dars progressi ({studentDetail.lesson_progress?.length || 0})</h4>
                             {studentDetail.lesson_progress?.length > 0 ? (
                                 <table className="admin-table" style={{ fontSize: '0.85rem' }}>
-                                    <thead><tr><th>Dars</th><th>Video</th><th>Test</th><th>Vazifa</th><th>Tugallandi</th></tr></thead>
+                                    <thead><tr><th>Dars</th><th>Video</th><th>Test</th><th>{t('admTask')}</th><th>Tugallandi</th></tr></thead>
                                     <tbody>
                                         {studentDetail.lesson_progress.map((lp, i) => (
                                             <tr key={i}>
