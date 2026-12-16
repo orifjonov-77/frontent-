@@ -542,14 +542,14 @@ export default function Layout() {
                                     className="btn btn-primary btn-lg install-btn-yes"
                                     onClick={handleConfirmInstall}
                                 >
-                                    <Download size={18} /> <span>Ha, yuklab olish</span>
+                                    <Download size={18} /> <span>{t('installYes')}</span>
                                 </button>
                                 <button
                                     type="button"
                                     className="btn btn-secondary btn-lg install-btn-no"
                                     onClick={() => setInstallGuideOpen(false)}
                                 >
-                                    <X size={18} /> <span>Yo'q</span>
+                                    <X size={18} /> <span>{t('installNo')}</span>
                                 </button>
                             </div>
                         </div>
