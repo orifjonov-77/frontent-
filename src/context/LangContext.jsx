@@ -126,6 +126,7 @@ const translations = {
         admChats: "Suhbatlar",
         admSave: "Saqlash",
         admSiteSettingsTitle: "Sayt va Aloqa Ma'lumotlarini Sozlash",
+        adminPanelTitle: "Admin Panel",
 
         // Login
         yourName: "Ismingiz",
@@ -481,6 +482,7 @@ const translations = {
         admChats: "Chats",
         admSave: "Save",
         admSiteSettingsTitle: "Site & Contact Settings",
+        adminPanelTitle: "Admin Panel",
 
         yourName: "Your name",
         phoneNumber: "Phone number",
@@ -822,6 +824,7 @@ const translations = {
         admChats: "Чаты",
         admSave: "Сохранить",
         admSiteSettingsTitle: "Настройки сайта и контактов",
+        adminPanelTitle: "Панель администратора",
 
         yourName: "Ваше имя",
         phoneNumber: "Номер телефона",
