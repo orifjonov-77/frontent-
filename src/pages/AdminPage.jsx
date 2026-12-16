@@ -854,13 +854,13 @@ export default function AdminPage() {
 
     const tabs = [
         { id: 'dashboard', icon: <LayoutDashboard size={16} />, label: 'Dashboard' },
-        { id: 'students', icon: <Users size={16} />, label: "O'quvchilar" },
-        { id: 'payments', icon: <CreditCard size={16} />, label: "To'lovlar" },
-        { id: 'content', icon: <BookOpen size={16} />, label: 'Kontent' },
-        { id: 'homework', icon: <FileText size={16} />, label: 'Vazifalar' },
-        { id: 'certificates', icon: <Award size={16} />, label: 'Sertifikatlar' },
-        { id: 'chat', icon: <MessageCircle size={16} />, label: 'Chat' },
-        { id: 'settings', icon: <Edit3 size={16} />, label: "Sayt ma'lumotlari" },
+        { id: 'students', icon: <Users size={16} />, label: t('adminStudents') },
+        { id: 'payments', icon: <CreditCard size={16} />, label: t('adminPayments') },
+        { id: 'content', icon: <BookOpen size={16} />, label: t('adminContent') },
+        { id: 'homework', icon: <FileText size={16} />, label: t('adminHomeworks') },
+        { id: 'certificates', icon: <Award size={16} />, label: t('adminCertificates') },
+        { id: 'chat', icon: <MessageCircle size={16} />, label: t('adminChat') },
+        { id: 'settings', icon: <Edit3 size={16} />, label: t('adminSettings') },
     ];
 
     const contentTabs = [
