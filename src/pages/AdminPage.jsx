@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 import { useAuth } from '../context/AuthContext';
+import { useLang } from '../context/LangContext';
 import { useNavigate } from 'react-router-dom';
 import { adminAPI, coursesAPI, clearApiCache } from '../api/client';
 import {
@@ -326,6 +327,7 @@ function DatabaseGaugeChart({ dbUsedMb = 16, dbMaxMb = 512, dbUsedPercent = 3.1,
 export default function AdminPage() {
     const { user, isAdmin } = useAuth();
     const navigate = useNavigate();
+    const { t } = useLang();
     const [tab, setTab] = useState('dashboard');
     const [newAdminPhone, setNewAdminPhone] = useState('+998');
     const [newAdminName, setNewAdminName] = useState('');
