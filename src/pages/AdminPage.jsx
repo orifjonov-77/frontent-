@@ -899,7 +899,7 @@ export default function AdminPage() {
 
     return (
         <div className="admin-page container animate-fade">
-            <h1 className="admin-title section-title"><LayoutDashboard size={24} /> Admin Panel</h1>
+            <h1 className="admin-title section-title"><LayoutDashboard size={24} /> {t('adminPanelTitle')}</h1>
 
             <div className="admin-tabs">
                 {tabs.map(t => (
