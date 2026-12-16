@@ -89,6 +89,11 @@ const translations = {
         adminCertificates: "Sertifikatlar",
         adminChat: "Chat",
         adminSettings: "Sayt ma'lumotlari",
+        adminTotalStudents: "Jami o'quvchilar",
+        adminApprovedPayments: "Tasdiqlangan to'lovlar",
+        adminPendingPayments: "Kutilayotgan to'lovlar",
+        adminTotalRevenue: "Jami daromad (so'm)",
+        adminDbSize: "Ma'lumotlar bazasi (Neon DB)",
 
         // Login
         yourName: "Ismingiz",
@@ -407,6 +412,11 @@ const translations = {
         adminCertificates: "Certificates",
         adminChat: "Chat",
         adminSettings: "Site Info",
+        adminTotalStudents: "Total Students",
+        adminApprovedPayments: "Approved Payments",
+        adminPendingPayments: "Pending Payments",
+        adminTotalRevenue: "Total Revenue (UZS)",
+        adminDbSize: "Database (Neon DB)",
 
         yourName: "Your name",
         phoneNumber: "Phone number",
@@ -711,6 +721,11 @@ const translations = {
         adminCertificates: "Сертификаты",
         adminChat: "Чат",
         adminSettings: "О сайте",
+        adminTotalStudents: "Всего учеников",
+        adminApprovedPayments: "Подтвержденные оплаты",
+        adminPendingPayments: "Ожидающие оплаты",
+        adminTotalRevenue: "Общий доход (сум)",
+        adminDbSize: "База данных (Neon DB)",
 
         yourName: "Ваше имя",
         phoneNumber: "Номер телефона",

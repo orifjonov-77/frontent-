@@ -930,12 +930,12 @@ export default function AdminPage() {
                                             {showStudents ? (
                                                 <>
                                                     <span className="hero-stat-value">{data.total_students}</span>
-                                                    <span className="hero-stat-label">Jami o'quvchilar</span>
+                                                    <span className="hero-stat-label">{t('adminTotalStudents')}</span>
                                                 </>
                                             ) : (
                                                 <>
                                                     <span className="hero-stat-value">***</span>
-                                                    <span className="hero-stat-label">Jami o'quvchilar</span>
+                                                    <span className="hero-stat-label">{t('adminTotalStudents')}</span>
                                                 </>
                                             )}
                                         </div>
@@ -945,7 +945,7 @@ export default function AdminPage() {
                                         <div className="hero-stat-decoration"></div>
                                     </div>
 
-                                    {/* Tasdiqlangan to'lovlar — toggle */}
+                                    {/* {t('adminApprovedPayments')} — toggle */}
                                     <div className={`hero-stat-card hero-stat-success ${!showPayments ? 'hero-stat-hidden' : ''}`}
                                         onClick={() => setShowPayments(prev => !prev)}
                                         style={{ cursor: 'pointer' }}>
@@ -954,12 +954,12 @@ export default function AdminPage() {
                                             {showPayments ? (
                                                 <>
                                                     <span className="hero-stat-value">{paymentStats?.totalPayments || data.approved_payments}</span>
-                                                    <span className="hero-stat-label">Tasdiqlangan to'lovlar</span>
+                                                    <span className="hero-stat-label">{t('adminApprovedPayments')}</span>
                                                 </>
                                             ) : (
                                                 <>
                                                     <span className="hero-stat-value">***</span>
-                                                    <span className="hero-stat-label">Tasdiqlangan to'lovlar</span>
+                                                    <span className="hero-stat-label">{t('adminApprovedPayments')}</span>
                                                 </>
                                             )}
                                         </div>
@@ -969,7 +969,7 @@ export default function AdminPage() {
                                         <div className="hero-stat-decoration"></div>
                                     </div>
 
-                                    {/* Kutilayotgan to'lovlar — toggle */}
+                                    {/* {t('adminPendingPayments')} — toggle */}
                                     <div className={`hero-stat-card hero-stat-warning ${!showPayments ? 'hero-stat-hidden' : ''}`}
                                         onClick={() => setShowPayments(prev => !prev)}
                                         style={{ cursor: 'pointer' }}>
@@ -978,12 +978,12 @@ export default function AdminPage() {
                                             {showPayments ? (
                                                 <>
                                                     <span className="hero-stat-value">{paymentStats?.pendingCount || data.pending_payments}</span>
-                                                    <span className="hero-stat-label">Kutilayotgan to'lovlar</span>
+                                                    <span className="hero-stat-label">{t('adminPendingPayments')}</span>
                                                 </>
                                             ) : (
                                                 <>
                                                     <span className="hero-stat-value">***</span>
-                                                    <span className="hero-stat-label">Kutilayotgan to'lovlar</span>
+                                                    <span className="hero-stat-label">{t('adminPendingPayments')}</span>
                                                 </>
                                             )}
                                         </div>
@@ -1002,12 +1002,12 @@ export default function AdminPage() {
                                             {showPayments ? (
                                                 <>
                                                     <span className="hero-stat-value">{paymentStats?.totalRevenue?.toLocaleString() || '0'}</span>
-                                                    <span className="hero-stat-label">Jami daromad (so'm)</span>
+                                                    <span className="hero-stat-label">{t('adminTotalRevenue')}</span>
                                                 </>
                                             ) : (
                                                 <>
                                                     <span className="hero-stat-value">***</span>
-                                                    <span className="hero-stat-label">Jami daromad (so'm)</span>
+                                                    <span className="hero-stat-label">{t('adminTotalRevenue')}</span>
                                                 </>
                                             )}
                                         </div>
@@ -1031,7 +1031,7 @@ export default function AdminPage() {
                                                     {data.db_used_percent ?? 3.1}% to'lgan
                                                 </small>
                                             </div>
-                                            <span className="hero-stat-label">Ma'lumotlar bazasi (Neon DB)</span>
+                                            <span className="hero-stat-label">{t('adminDbSize')}</span>
                                             <div style={{
                                                 height: '6px',
                                                 background: 'var(--bg-input)',
