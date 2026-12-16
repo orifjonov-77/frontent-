@@ -1066,9 +1066,9 @@ export default function AdminPage() {
                                                 <div className="chart-card-header">
                                                     <div className="chart-card-title">
                                                         <Activity size={18} />
-                                                        <span>Daromad dinamikasi (Oxirgi oylar)</span>
+                                                        <span>{t('adminRevenueDyn')}</span>
                                                     </div>
-                                                    <span className="chart-badge">Oylik statistika</span>
+                                                    <span className="chart-badge">{t('adminMonthlyStats')}</span>
                                                 </div>
                                                 <RevenueTimelineChart data={paymentStats.monthlyTimeline} showPayments={showPayments} />
                                                 <div className="chart-footer-metrics">
@@ -1092,9 +1092,9 @@ export default function AdminPage() {
                                                 <div className="chart-card-header">
                                                     <div className="chart-card-title">
                                                         <Database size={18} />
-                                                        <span>Baza sig'imi (Neon PostgreSQL)</span>
+                                                        <span>{t('adminDbCapacity')}</span>
                                                     </div>
-                                                    <span className="chart-badge db-badge">Jonli hisobot</span>
+                                                    <span className="chart-badge db-badge">{t('adminLiveReport')}</span>
                                                 </div>
                                                 <DatabaseGaugeChart
                                                     dbUsedMb={data.db_size_mb || 16}
@@ -1112,7 +1112,7 @@ export default function AdminPage() {
                                                 <div className="chart-card-header">
                                                     <div className="chart-card-title">
                                                         <BarChart3 size={18} />
-                                                        <span>Modul bo'yicha daromad ulushi (Donut Chart)</span>
+                                                        <span>{t('adminModuleShare')}</span>
                                                     </div>
                                                 </div>
                                                 <ModuleDonutChart
@@ -1127,7 +1127,7 @@ export default function AdminPage() {
                                                 <div className="chart-card-header">
                                                     <div className="chart-card-title">
                                                         <CreditCard size={18} />
-                                                        <span>To'lovlar holati taqsimoti</span>
+                                                        <span>{t('adminPaymentDist')}</span>
                                                     </div>
                                                 </div>
                                                 <StatusBreakdownChart
@@ -1139,7 +1139,7 @@ export default function AdminPage() {
                                                 <div className="recent-payments-mini-section">
                                                     <div className="profit-header" style={{ marginTop: '1.25rem', marginBottom: '0.75rem' }}>
                                                         <TrendingUp size={16} />
-                                                        <span style={{ fontSize: '0.85rem' }}>Oxirgi tasdiqlangan to'lovlar</span>
+                                                        <span style={{ fontSize: '0.85rem' }}>{t('adminRecentPayments')}</span>
                                                     </div>
                                                     {paymentStats.recentPayments.length === 0 ? (
                                                         <p className="empty-text">Hali to'lovlar yo'q</p>
